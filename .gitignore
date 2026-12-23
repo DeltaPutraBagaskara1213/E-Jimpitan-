@@ -1,0 +1,19 @@
+# Gradle & Android Studio
+*.iml
+.gradle/
+**/.gradle/
+build/
+**/build/
+.kotlin/
+**/.kotlin/
+local.properties
+**/local.properties
+.idea/
+**/.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS & Editor
+.DS_Store
+Thumbs.db

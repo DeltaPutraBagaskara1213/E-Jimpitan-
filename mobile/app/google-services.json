@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889176551427",
+    "project_id": "e-jimpitan-ce7c2",
+    "storage_bucket": "e-jimpitan-ce7c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889176551427:android:5caf3f7aac1fc233341e36",
+        "android_client_info": {
+          "package_name": "com.delta_putra.e_jimpitan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkD0SAw5CfqtnDGdYLZsl6yZTO7eeUtDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
